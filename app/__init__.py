@@ -1,3 +1,7 @@
+"""
+This is init file
+"""
+
 from flask import Flask
 import os
 
