@@ -7,6 +7,7 @@ from flask import Flask
 import os
 
 def create_app():
+    """Create and configure the Flask application."""
     base_dir = os.path.abspath(os.path.dirname(__file__))
     app = Flask(
         __name__,

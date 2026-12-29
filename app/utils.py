@@ -1,7 +1,9 @@
+"""Utility functions for the password generator application."""
 import random
 import string
 
 def generate_password(length, modes):
+    """Generate a random password based on the specified length and modes."""
     chars = ""
     if "numeric" in modes:
         chars += string.digits
